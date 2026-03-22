@@ -1,0 +1,50 @@
+.card_produto {
+    width: 280px;
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    /* garante que a imagem respeite o radius */
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+
+}
+
+/* imagem do topo */
+.card_produto img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+
+
+}
+
+.titulo_produto {
+    background: var(--vinho);
+    color: white;
+    font-weight: 600;
+    font-size: 22px;
+    padding: 14px 10px;
+    margin: 0;
+}
+
+.desc_produto {
+    color: #000;
+    font-size: 16px;
+    padding: 26px 18px;
+    margin: 0;
+    /* altura da linha do texto, ou seja, o espaço vertical entre uma linha e outra.
+Pensa nele como o “respiro” do texto */
+    line-height: 1.4;
+}
+
+.valor_produto {
+    background: var(--vinho);
+    color: var(--laranja-destaque);
+    font-weight: 600;
+    font-size: 22px;
+    padding: 16px;
+    margin: 0;
+}
+

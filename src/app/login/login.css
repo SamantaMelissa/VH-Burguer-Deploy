@@ -1,0 +1,123 @@
+:root {
+    --fundo-claro: #f1f1f1;
+    --fundo-escuro: #232122;
+    --laranja-destaque: #FFA300;
+    --vinho: #451201;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Fredoka", sans-serif;
+}
+
+/* layout 2 colunas */
+.main_login {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--fundo-claro);
+}
+
+/* imagem do lado esquerdo */
+.main_login img {
+    max-height: 100vh;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    display: block;
+}
+
+/* lado direito (form) */
+.formulario {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px 24px;
+}
+
+/* bloco do form */
+.formulario form {
+    width: 100%;
+    max-width: 520px;
+}
+
+.formulario h1 {
+    width: 100%;
+    max-width: 520px;
+    text-align: center;
+    font-size: 42px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 36px;
+    letter-spacing: 1px;
+}
+
+/* campos */
+.campo_form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.campo_form label {
+    font-size: 18px;
+    font-weight: 500;
+    color: #111;
+}
+
+/* inputs estilo "cartão" */
+.campo_form input {
+    height: 52px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    padding: 0 18px;
+    font-size: 16px;
+    background: #fff;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.10);
+    outline: none;
+}
+
+.campo_form input:focus {
+    border-color: rgba(255, 163, 0, 0.6);
+}
+
+/* link alinhado à direita */
+.link_senha,
+.formulario a {
+    display: block;
+    text-align: right;
+    margin: 6px 0 26px;
+    text-decoration: none;
+    color: var(--vinho);
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* botão laranja */
+.formulario button {
+    width: 100%;
+    height: 52px;
+    border: none;
+    border-radius: 10px;
+    background: var(--laranja-destaque);
+    color: #111;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* responsivo: empilha no celular */
+@media (max-width: 1000px) {
+    .main_login {
+        grid-template-columns: 1fr;
+    }
+
+    .main_login img {
+        display: none;
+    }
+}

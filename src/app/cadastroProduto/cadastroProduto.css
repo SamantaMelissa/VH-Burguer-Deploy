@@ -1,0 +1,306 @@
+/* -----------------------------BANNER HAMBURGUER--------------------------------- */
+
+.banner_hamburguer {
+    background-color: var(--fundo-claro);
+
+    display: flex;
+    justify-content: center;
+
+    min-height: 90vh;
+}
+
+.container_flex_section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 20px;
+    height: 100%;
+    padding: 100px 0;
+}
+
+
+.container_flex_section h1 {
+    color: var(--laranja-destaque);
+    font-size: 80px;
+    font-weight: 500;
+
+    text-transform: uppercase;
+    text-align: center;
+
+}
+
+.botoes_banner_hamburguer {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 50px;
+}
+
+.btn_atendimento,
+.btn_cardapio {
+    width: 400px;
+    height: 60px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+    border: none;
+
+    font-weight: 500;
+    font-size: 25px;
+
+}
+
+.btn_atendimento {
+    background-color: var(--laranja-destaque);
+    color: var(--vinho);
+}
+
+.btn_cardapio {
+    background-color: var(--vinho);
+    color: var(--laranja-destaque);
+}
+
+.container_flex_section img {
+    width: 60%;
+}
+
+/* -----------------------------FIM BANNER HAMBURGUER--------------------------------- */
+
+
+/* -----------------------------SECTION CAD PRODUTO--------------------------------- */
+/* ===== SEÇÃO ===== */
+.cad_produto{
+    background:#5a1605;            /* vinho escuro do fundo */
+    padding:60px 20px;
+    min-height:50vh;
+}
+
+/* container central */
+.container_flex_cad_produto{
+    max-width:700px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* ===== TÍTULO ===== */
+.cad_produto h2{
+    color:var(--laranja-destaque);
+    text-transform:uppercase;
+    letter-spacing:2px;
+    margin-bottom:40px;
+    text-align:center;
+    font-size:60px;
+    font-weight:600;
+}
+
+/* ===== FORM ===== */
+.cad_produto form{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* bloco campos */
+.campos_cad{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+/* cada campo */
+.campo_cad{
+    display:flex;
+    flex-direction:column;
+}
+
+/* label */
+.campo_cad label{
+    color:#fff;
+    font-size:16px;
+    margin-bottom:6px;
+}
+
+/* inputs gerais */
+.campo_cad input{
+    background:#FFFFFF;
+    border:none;
+    border-radius:8px;
+    padding:14px 16px;
+    font-size:16px;
+    outline:none;
+}
+
+/* input file estilo parecido */
+.campo_cad input[type="file"]{
+    padding:12px;
+}
+
+/* foco */
+.campo_cad input:focus{
+    box-shadow:0 0 0 2px var(--laranja-destaque);
+    background:#eee;
+}
+
+/* ===== BOTÃO ===== */
+.cad_produto button{
+    margin-top:35px;
+    background:var(--laranja-destaque);
+    border:none;
+    padding:14px 40px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.2s;
+}
+
+/* hover */
+.cad_produto button:hover{
+    transform:translateY(-2px);
+    filter:brightness(1.05);
+}
+
+/* -----------------------------FIM CAD PRODUTO--------------------------------- */
+
+
+/* -----------------------------SECTION CARDAPIO--------------------------------- */
+.cardapio {
+    background-color: var(--fundo-claro);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+
+}
+
+.container_flex_cardapio {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 50px;
+    padding: 100px 0;
+}
+
+.container_flex_cardapio h2 {
+    color: var(--laranja-destaque);
+    font-size:60px;
+    font-weight:600;
+
+    text-transform: uppercase;
+}
+
+.filtros {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.select_filtro{
+    padding: 10px 14px;
+
+    border-radius: 12px;
+    border: 2px solid transparent;
+
+    background: #fff;
+    color: #333;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+
+    outline: none;
+    cursor: pointer;
+
+    transition: all .25s ease;
+}
+
+/* hover fofinho */
+.select_filtro:hover{
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* foco elegante */
+.select_filtro:focus{
+    border-color: var(--laranja-destaque);
+}
+
+/* opcional: largura mínima */
+.select_filtro{
+    min-width: 200px;
+}
+
+/* -----------------------------FIM SECTION CARDAPIO--------------------------------- */
+
+
+/* -----------------------------SECTION UNIDADES--------------------------------- */
+.unidades {
+    background-color: var(--fundo-escuro);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 60vh;
+}
+
+.container_flex_unidades {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+    color: white;
+
+    height: 90%;
+}
+
+.container_flex_unidades img {
+    border-radius: 15px;
+    width: 30%;
+}
+
+.texto_unidades {
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.texto_unidades h2 {
+    font-size: 60px;
+    font-weight: 600;
+
+    text-transform: uppercase;
+}
+
+.lista_unidades {
+    font-size: 20px;
+    line-height: 2.5;
+}
+
+/* -----------------------------FIM SECTION UNIDADES--------------------------------- */
+
+
+
+
+
+html{
+   scroll-behavior: smooth;
+}

@@ -1,0 +1,37 @@
+.header_home {
+    background-color: var(--fundo-claro);
+    display: flex;
+    justify-content: center;
+}
+
+.container_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.link_nav_header {
+    min-width: 300px;
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.link_nav_header a {
+    text-decoration: none;
+    color: var(--vinho);
+    font-weight: 600;
+}
+
+.link_nav_header a:hover {
+    color: var(--laranja-destaque);
+}
+
+
+.btn_img_sair {
+    width: 30px;
+}
+
+.btn_sair {
+    border: none;
+}
